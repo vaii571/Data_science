@@ -1,0 +1,11 @@
+ID,City,Level,Hours,Passed
+S01,Pune,Beginner,4,No
+S02,Mumbai,Advanced,9,Yes
+S03,Nagpur,Intermediate,,Yes
+S04,Pune,Intermediate,6,Yes
+S05,Mumbai,Beginner,3,No
+S05,Mumbai,Beginner,3,No
+S06,Pune,Advanced,8,Yes
+S07,,Beginner,5,No
+S08,Nagpur,Intermediate,70,Yes
+S09,Pune,Intermediate,7,Yes
